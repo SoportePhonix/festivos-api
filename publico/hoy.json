@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-25",
-  "festivo": true,
-  "nombre": "Navidad",
-  "fuente": "ley",
-  "generado": "2026-12-25T07:04:48-05:00"
+  "fecha": "2026-12-26",
+  "festivo": false,
+  "nombre": null,
+  "fuente": null,
+  "generado": "2026-12-26T06:36:21-05:00"
 }
